@@ -1,0 +1,32 @@
+name: frameone
+description: FrameOne 1.0 — 本地、极简、专业的拍摄与照片后期工作台。
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.12.2
+  camera_windows: ^0.3.1
+  collection: ^1.19.1
+  file_picker: ^13.4.1
+  image: ^4.13.1
+  intl: ^0.20.2
+  path_provider: ^2.1.5
+  provider: ^6.1.5
+  shared_preferences: ^2.5.3
+  uuid: ^4.5.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/
