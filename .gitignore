@@ -1,3 +1,4 @@
+# Flutter / Dart 构建产物
 .tools/
 .build/
 build/
@@ -6,16 +7,37 @@ dist/
 .packages
 .flutter-plugins
 .flutter-plugins-dependencies
+
+# IDE / 编辑器
 .idea/
 .vscode/
 *.iml
+
+# 日志与系统文件
 *.log
+.DS_Store
+Thumbs.db
+
+# 测试覆盖率
+coverage/
+
+# 项目内自定义的 pub 缓存（如设置了 PUB_CACHE）
+.pub-cache/
+.pub/
+
+# Android 本机配置与签名材料：绝不要提交
 android/key.properties
 android/local.properties
 android/.cxx/
-android/app/*.jks
-android/app/*.keystore
+*.jks
+*.keystore
+
+# Windows 构建中间产物
 windows/flutter/ephemeral/
+
+# 由 Flutter 工具生成
 web/flutter_bootstrap.js
+
+# Kotlin 构建缓存
 android/.kotlin/
 .kotlin/
