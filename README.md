@@ -6,7 +6,7 @@
 
 **本地、极简、专业的拍摄与照片后期工作台**
 
-[![CI](https://github.com/Ansel-official/frameone.R/actions/workflows/ci.yml/badge.svg)](https://github.com/Ansel-official/frameone.R/actions/workflows/ci.yml)
+[![CI](https://github.com/Ansel-official/frameone.Reset/actions/workflows/ci.yml/badge.svg)](https://github.com/Ansel-official/frameone.Reset/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Flutter](https://img.shields.io/badge/Flutter-3.47%2B-02569B?logo=flutter&logoColor=white)
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Android%20%7C%20Web-lightgrey)
@@ -111,8 +111,8 @@ Windows、Android、Web 三端共用 `lib/` 下的同一套代码，当前版本
 ### 运行
 
 ```bash
-git clone https://github.com/Ansel-official/frameone.R.git
-cd frameone.R
+git clone https://github.com/Ansel-official/frameone.Reset.git
+cd frameone.Reset
 flutter pub get
 flutter run -d windows    # 或 -d chrome，或已连接的 Android 设备
 ```
