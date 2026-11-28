@@ -33,7 +33,7 @@ bash scripts/check.sh
 - 遵循 `analysis_options.yaml` 中的 `flutter_lints` 规则，提交前确保 `flutter analyze` 通过。
 - 保持本地优先：不引入账号、云同步、遥测或远程模型调用。
 - 图像处理放在 `lib/services/` 或 `lib/plugins/`；界面状态集中在 `lib/state/app_state.dart`。
-- 新增插件操作时必须同时更新 `lib/plugins/builtin_plugins.dart` 中的白名单和参数范围校验。
+- 新增插件操作时，必须同时更新 `lib/plugins/builtin_plugins.dart` 的操作白名单、`lib/plugins/plugin_api.dart` 中 `PluginOperations.apply` 的实现与参数范围校验。
 - 不要提交构建产物、签名文件或本机路径，`.gitignore` 已覆盖主要产物。
 
 ## 分支与提交
