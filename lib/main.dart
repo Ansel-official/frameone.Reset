@@ -55,7 +55,6 @@ class AppShell extends StatefulWidget {
 
 class _AppShellState extends State<AppShell> {
   int _index = 0;
-  bool _shortcutsReady = false;
 
   static const _destinations = [
     NavigationDestination(
@@ -89,10 +88,7 @@ class _AppShellState extends State<AppShell> {
   void initState() {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (!_shortcutsReady) {
-        _shortcutsReady = true;
-        FocusManager.instance.primaryFocus?.requestFocus();
-      }
+      FocusManager.instance.primaryFocus?.requestFocus();
     });
   }
 
