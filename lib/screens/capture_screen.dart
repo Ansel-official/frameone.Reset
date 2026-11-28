@@ -108,8 +108,11 @@ class _CaptureScreenState extends State<CaptureScreen>
       final maxZoom = await controller.getMaxZoomLevel();
       final minZoom = await controller.getMinZoomLevel();
       await controller.setZoomLevel(_zoom.clamp(minZoom, maxZoom));
-      if (mounted) setState(() => _maxZoom = maxZoom);
-      setState(() => _error = null);
+      if (!mounted) return;
+      setState(() {
+        _maxZoom = maxZoom;
+        _error = null;
+      });
     } catch (error) {
       if (mounted) setState(() => _error = '无法启动相机：$error\n请检查系统相机权限。');
     } finally {
