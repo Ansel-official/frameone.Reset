@@ -89,6 +89,13 @@ Windows、Android、Web 三端共用 `lib/` 下的同一套代码，当前版本
 | 按住对比原图 | `Space` |
 | 返回 | `Esc` |
 
+## 技术栈
+
+- Flutter 3.47 / Dart 3.13，Material 3；状态管理使用 `provider` 的 `ChangeNotifier`。
+- `camera` + `camera_windows` / `camera_web` 负责拍摄；`image` 负责解码、像素管线与编码导出。
+- `file_picker` 负责导入 / 导出文件；`path_provider` 与 `shared_preferences` 负责本地文件与设置；`uuid` 生成照片 ID。
+- `flutter_lints` 做静态分析，`flutter test` 运行单元与控件测试。
+
 ## 快速开始
 
 ### 前置依赖
