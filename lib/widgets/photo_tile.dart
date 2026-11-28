@@ -3,7 +3,6 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:frameone/models/photo_asset.dart';
 import 'package:frameone/widgets/common.dart';
-import 'package:intl/intl.dart';
 
 class PhotoThumb extends StatelessWidget {
   const PhotoThumb({super.key, required this.photo, this.fit = BoxFit.cover});
@@ -141,5 +140,3 @@ class PhotoTile extends StatelessWidget {
     );
   }
 }
-
-String formatDate(DateTime date) => DateFormat('yyyy.MM.dd HH:mm').format(date);
